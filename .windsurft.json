@@ -1,0 +1,53 @@
+{
+  "language": {
+    "code": "en",
+    "documentation": "es"
+  },
+
+  "analysis": {
+    "scrapers": "scrapers/"
+  },
+
+  "rules": {
+    "analyze_scrapers": true,
+    "prefer_python": true,
+    "prefer_simple_clear_code": true,
+    "avoid_overengineering": true,
+    "single_file_scrapers": true,
+    "write_clearly_explained_code": true,
+    "no_extra_architecture": true
+  },
+
+  "docs_output": "docs/",
+  "auto_generate_docs": false,
+
+  "outputs": "outputs/",
+
+  "create_files": [
+    "docs/code-style.md"
+  ],
+
+  "patterns": {
+    "scraper": "scrapers/{name}_scraper.py"
+  },
+
+  "context": {
+    "scraping": {
+      "language": "python",
+      "tools": {
+        "http": "requests",
+        "parse_html": "beautifulsoup4",
+        "parse_fast": "lxml",
+        "dynamic_js": "playwright",
+        "dataframes": "pandas"
+      },
+      "style": {
+        "functions_small": true,
+        "snake_case": true,
+        "minimal_comments": true,
+        "print_steps": true,
+        "no_classes_if_not_needed": true
+      }
+    }
+  }
+}
